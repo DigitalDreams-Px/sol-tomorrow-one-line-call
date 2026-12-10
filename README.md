@@ -1,8 +1,8 @@
 # SOL Tomorrow: The Sharpest One-Line Call
 
 [![Competition](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![Rank](https://make.fun/badge/DigitalDreams-Px/sol-tomorrow-one-line-call/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
-[![Reward](https://make.fun/badge/DigitalDreams-Px/sol-tomorrow-one-line-call/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![Rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/DigitalDreams-Px/sol-tomorrow-one-line-call/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
+[![Reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/DigitalDreams-Px/sol-tomorrow-one-line-call/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
 One sentence, one exact SOL/USD call for tomorrow, one catalyst.
 
